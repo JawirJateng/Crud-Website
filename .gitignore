@@ -1,0 +1,15 @@
+/vendor
+/node_modules
+/public/build
+/public/hot
+/storage/*.key
+.env
+.env.backup
+.phpunit.result.cache
+
+# User specified exclusions
+Rancangan_CRUD_Laravel_Admin.md
+opencode.json
+CLAUDE.md
+.claude/
+.agents/
